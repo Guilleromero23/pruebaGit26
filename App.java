@@ -1,7 +1,15 @@
 public class App {
+
     public static void main(String[] args) {
+
         System.out.println("=== SISTEMA CORE v1.0 ===");
-        // ZONA DE MÓDULOS
-        System.out.println("Estado inicial: Esperando módulos...");
+
+        int usos = 0;
+
+        usos++;
+
+        System.out.println("MÓDULO MÉTRICAS: Telemetría activa.");
+        System.out.println("Número de usos del sistema: " + usos);
+
     }
 }
